@@ -1,4 +1,3 @@
-# tienda-don-carlos
 # Caja para tienda de barrio
 
 Programa de consola en Python que registra los productos de una venta, calcula el total a pagar y el vuelto del cliente.
