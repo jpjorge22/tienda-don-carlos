@@ -1,1 +1,30 @@
 # tienda-don-carlos
+# Caja para tienda de barrio
+
+Programa de consola en Python que registra los productos de una venta, calcula el total a pagar y el vuelto del cliente.
+
+## Funciones
+- Registro de varios productos con precio y cantidad
+- Subtotal por producto y total de la venta
+- Finaliza el registro al escribir `fin`, en mayúsculas o minúsculas
+- Avisa cuánto falta si el pago no alcanza
+- Calcula el vuelto
+- Vuelve a preguntar si en el pago se escribe algo que no es un número entero
+
+## Tecnologías
+- Python 3
+
+## Cómo ejecutarlo
+1. Descarga o clona este repositorio
+2. Abre una terminal en la carpeta del proyecto
+3. Ejecuta `python caja.py`
+
+## Mejoras pendientes
+- Validar texto en precio y cantidad
+- Rechazar valores negativos
+- Aceptar pagos por partes
+
+## Lo que aprendí
+- A diseñar la lógica en pasos antes de escribir código
+- A usar ciclos `while`, condicionales `if/else` y manejo de errores con `try/except`
+- A probar casos borde, como un pago exacto o escribir texto donde va un número
