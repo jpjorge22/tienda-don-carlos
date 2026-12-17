@@ -25,6 +25,8 @@ Programa de consola en Python que registra los productos de una venta, calcula e
 - Aceptar pagos por partes
 
 ## Lo que aprendí
-- A diseñar la lógica en pasos antes de escribir código
-- A usar ciclos `while`, condicionales `if/else` y manejo de errores con `try/except`
-- A probar casos borde, como un pago exacto o escribir texto donde va un número
+- A pensar los pasos antes de escribir el código
+- A hacer que el programa repita una tarea (`while`)
+- A hacer que el programa tome decisiones (`if/else`)
+- A evitar que se cierre si escriben letras en el pago (`try/except`)
+- A probar qué pasa en situaciones poco comunes, como un pago exacto
